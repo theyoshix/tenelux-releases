@@ -1,7 +1,7 @@
 {
   "id": "synth-sunset",
   "name": "Synth Sunset",
-  "author": "Notepad Omega",
+  "author": "Tenelux",
   "background": {
     "animated": {
       "renderer": "synthGrid",

@@ -1,7 +1,7 @@
 {
   "id": "northern-lights",
   "name": "Northern Lights",
-  "author": "Notepad Omega",
+  "author": "Tenelux",
   "background": {
     "animated": {
       "renderer": "aurora",
